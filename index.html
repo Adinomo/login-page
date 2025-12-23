@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Premium - Animated</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles"></div>
+    <div class="wave"></div>
+    
+    <div class="container">
+        <div class="form-container">
+            <div class="logo">
+                <div class="logo-icon">🚀</div>
+                <h2>Premium Login</h2>
+                <p>Selamat datang kembali</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label>Email</label>
+                    <span class="input-line"></span>
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" id="password" required>
+                    <label>Password</label>
+                    <span class="input-line"></span>
+                    <i class="toggle-password" onclick="togglePassword()">👁️</i>
+                </div>
+                
+                <button type="submit" class="login-btn">
+                    <span>Masuk</span>
+                    <div class="spinner"></div>
+                </button>
+                
+                <div class="options">
+                    <label>
+                        <input type="checkbox" id="remember"> Ingat saya
+                    </label>
+                    <a href="#" class="forgot">Lupa Password?</a>
+                </div>
+            </form>
+            
+            <div class="social-login">
+                <p>atau login dengan</p>
+                <div class="social-buttons">
+                    <button class="social-btn google">Google</button>
+                    <button class="social-btn apple">Apple</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
